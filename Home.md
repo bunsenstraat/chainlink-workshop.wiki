@@ -1,9 +1,9 @@
 # Mixing the Chains! Cross-Chain ZK Circuits in Remix
 A Remix Workshop for Smartcon Barcelona
-What we will build
-The problem
+## What we will build
+### The problem
 A company runs a number of websites and has some public repositories with code on GitHub. It struggles with security issues and bugs. In order to get a grip on the situation it wants to invite some white hat hackers to regularly check the sites and the code, and find exploits. It also wants these hackers to check the exploits that others discover to see if they are valid. However, it discovers these hackers would like to remain anonymous to the company, and to each other, so no personal or professional conflicts arise from the process. These hackers have accounts on-chain that they want to be paid on, but not all of them are on the same chain as the company.
-The solution
+### The solution
 To solve this, the company sets up a contract on a base chain, a hackergroup contract, allowing hackers to join the group anonymously. This contract allows the hackers to submit bugs. A bug contains a CID which points to IPFS where they publish a document outlining the bug. The other hackers can read these submissions and then either approve or reject the bug within a certain period of time. When enough votes are in, the bug is approved or rejected. The submitter will get paid based on the results of the vote. The voters will also get a reward payment in any case. This system can be expanded to setting conditions for pay-outs, reputation building and so forth, but that is beyond the scope of this project.
 To submit data to the contract, the hackers need to provide a Zero Knowledge proof that shows they are actually members of the hired team. This is done using a Semaphore ZK trusted setup. 
 Cross-Chain
