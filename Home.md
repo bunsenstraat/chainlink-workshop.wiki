@@ -1,4 +1,4 @@
-Mixing the Chains! Cross-Chain ZK Circuits in Remix
+# Mixing the Chains! Cross-Chain ZK Circuits in Remix
 A Remix Workshop for Smartcon Barcelona
 What we will build
 The problem
